@@ -1,5 +1,7 @@
 # ai-roi-decision-tracker
 
+[![CI](https://github.com/nazaa-arch/ai-roi-decision-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ai-roi-decision-tracker/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > **AI ROI & Decision-Workflow Readiness Tracker** — TypeScript/Next.js dashboard and zero-dependency Python CLI mapping team decision workflows, human-in-the-loop (HITL) checkpoints, and pre/post-AI business ROI.
 
 ## Tujuan
